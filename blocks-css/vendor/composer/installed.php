@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'codeinwp/themeisle-sdk' => array(
-            'pretty_version' => '3.3.73',
-            'version' => '3.3.73.0',
-            'reference' => 'f242bafc4d216bcb1957d800bf9bde679514d137',
+            'pretty_version' => '3.3.74',
+            'version' => '3.3.74.0',
+            'reference' => '3131818293a5c08105d443fa7c476cfe339b0299',
             'type' => 'library',
             'install_path' => __DIR__ . '/../codeinwp/themeisle-sdk',
             'aliases' => array(),
